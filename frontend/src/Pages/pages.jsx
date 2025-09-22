@@ -1,9 +1,12 @@
 import React from 'react'
+import Footer from '../Components/Footer'
 
 const pages = () => {
   return (
     <div>
-      <p>titulo</p>
+
+      
+      <Footer />
     </div>
   )
 }
